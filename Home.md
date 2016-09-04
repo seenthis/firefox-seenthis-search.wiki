@@ -68,3 +68,14 @@ dexie the like operator
 
 list.js semble être une bonne alternative à incsearch
 * http://www.listjs.com/
+
+## i18n
+
+La base : https://developer.mozilla.org/en-US/Add-ons/WebExtensions/Internationalization
+
+Des pistes pour permettre d'internationaliser des éléments du DOM :
+* https://gist.github.com/eligrey/738199 (solution retenue)
+* https://gist.github.com/IceCreamYou/f732bfe0d6b5ee42785f
+* https://github.com/ruyadorno/dom-i18n
+* https://github.com/wikimedia/jquery.i18n
+* http://i18next.com/
