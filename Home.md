@@ -1,6 +1,6 @@
 ## Packaging
 
-`zip -r -FS ../my-extension.zip * --exclude '*.git*'`
+`zip -r -FS seenthis_search-0.3.X-fx.xpi * --exclude '*.git*'`
 
 https://extensionworkshop.com/documentation/publish/package-your-extension/#package-linux 
 
