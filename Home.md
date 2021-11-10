@@ -1,4 +1,10 @@
-# webextension
+## Packaging
+
+`zip -r -FS ../my-extension.zip * --exclude '*.git*'`
+
+https://extensionworkshop.com/documentation/publish/package-your-extension/#package-linux 
+
+## TODO (?)
 
 utiliser localforage au lieu de localstorage
 
